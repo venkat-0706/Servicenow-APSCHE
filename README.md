@@ -1,5 +1,6 @@
 
 
+
 # Asset Management Portal
 
 This project implements an Asset Management Portal built on the **ServiceNow platform**, leveraging its core functionalities for data management, process automation, and user interface customization.
@@ -85,3 +86,4 @@ This project implements an Asset Management Portal built on the **ServiceNow pla
   * [cite\_start]**Target Table**: `u_asset_inventory` [cite: 413]
   * **Purpose**: Provides a tabular display of records from the `asset inventory` table, enabling searching and quick overview of data.
   * [cite\_start]**Displayed Columns**: `number`, `Asset name`, `assigned to`, `purchase date`, `Status`, `Sys ID`, `warranty expire` [cite: 424, 427, 433, 434, 435, 436, 449]
+
